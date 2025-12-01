@@ -254,7 +254,7 @@ function handleBtnTweetClick(){
 let clear = ""
 tweetsData.unshift(
     {
-        handle: `@Muthu07`,
+        handle: `@Sreekanth01`,
         profilePic: `/images/untitled Project.jpg`,
         likes: 0,
         retweets: 0,
